@@ -1,0 +1,6 @@
+{
+  "name": "آموزش زبان با امیر",
+  "description": "اپلیکیشن گام‌به‌گام و آفلاین آموزش زبان انگلیسی به فارسی با آقای جغد عینکی امیر",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

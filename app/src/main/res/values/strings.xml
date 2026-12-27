@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">آموزش زبان با امیر</string>
+    <string name="brand_english">A-Z with Amir</string>
+    <string name="mascot_name">آقای جغد عینکی امیر</string>
+    <string name="mascot_english">Professor Hoo</string>
+
+    <string name="nav_path">مسیر من</string>
+    <string name="nav_practice">تمرین</string>
+    <string name="nav_achievements">افتخارات</string>
+    <string name="nav_progress">پیشرفت</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <string name="term_xp">نشان دانش</string>
+    <string name="term_streak">ردّ یادگیری</string>
+    <string name="term_lesson">گام</string>
+    <string name="term_achievement">نشان افتخار</string>
+    <string name="term_review">مرور هوشمند</string>
+
+    <string name="onboarding_start">شروع یادگیری</string>
+    <string name="onboarding_next">ادامه</string>
+    <string name="onboarding_skip">رد شدن</string>
+
+    <string name="cd_mascot_welcome">تصویر خوشامدگویی آقای جغد عینکی امیر</string>
+    <string name="cd_mascot_celebrate">تصویر شادی آقای جغد عینکی امیر</string>
+    <string name="cd_mascot_thinking">تصویر فکر کردن آقای جغد عینکی امیر</string>
+    <string name="cd_mascot_surprised">تصویر شگفت‌زده شدن آقای جغد عینکی امیر</string>
+    <string name="cd_listen_audio">پخش تلفظ انگلیسی</string>
+    <string name="cd_listen_slow">پخش آهسته تلفظ انگلیسی</string>
+    <string name="cd_mic_practice">ضبط صدا برای تمرین تلفظ</string>
+    <string name="cd_close_lesson">بستن گام آموزشی</string>
+    <string name="cd_locked_lesson">گام قفل شده</string>
+    <string name="cd_completed_lesson">گام تکمیل شده</string>
+    <string name="cd_current_lesson">گام فعلی</string>
+
+    <string name="settings_reset_title">بازنشانی کامل پیشرفت یادگیری</string>
+    <string name="settings_reset_desc">تمامی گام‌های تکمیل‌شده، نشان دانش، ردّ یادگیری، افتخارات و مرورها پاک می‌شوند و برنامه از ابتدا شروع می‌شود.</string>
+    <string name="settings_reset_confirm">بله، بازنشانی شود</string>
+    <string name="settings_reset_cancel">انصراف</string>
+</resources>
